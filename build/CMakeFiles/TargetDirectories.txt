@@ -1,0 +1,5 @@
+C:/Users/17406/Desktop/games/build/CMakeFiles/edit_cache.dir
+C:/Users/17406/Desktop/games/build/CMakeFiles/rebuild_cache.dir
+C:/Users/17406/Desktop/games/build/01_sdl_test/CMakeFiles/SdlTest.dir
+C:/Users/17406/Desktop/games/build/01_sdl_test/CMakeFiles/edit_cache.dir
+C:/Users/17406/Desktop/games/build/01_sdl_test/CMakeFiles/rebuild_cache.dir

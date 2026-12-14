@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/17406/Desktop/games/build/cmake_install.cmake",
+		"C:/Users/17406/Desktop/games/build/01_sdl_test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

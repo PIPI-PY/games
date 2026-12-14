@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/17406/Desktop/games/build/01_sdl_test",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\SdlTest.dir\\includes_CXX.rsp -g -std=gnu++20 -o CMakeFiles\\SdlTest.dir\\main.cpp.obj -c C:\\Users\\17406\\Desktop\\games\\01_sdl_test\\main.cpp",
+  "file": "C:/Users/17406/Desktop/games/01_sdl_test/main.cpp",
+  "output": "01_sdl_test/CMakeFiles/SdlTest.dir/main.cpp.obj"
+}
+]
